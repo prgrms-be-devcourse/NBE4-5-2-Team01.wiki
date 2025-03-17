@@ -1,7 +1,6 @@
 # 음악 캘린더 API Documentation
 
-이 저장소는 음악 캘린더 서비스의 API 문서를 담고 있습니다.  
-Swagger 스펙 중 **description**이 포함된 API 엔드포인트만을 아래 표로 정리했습니다.
+음악 캘린더 서비스의 API 문서를 담고 있습니다.  
 
 ---
 
