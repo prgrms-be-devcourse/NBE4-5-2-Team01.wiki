@@ -105,12 +105,12 @@
 
 | HTTP Method | URL                             | Summary               | Description                                          |
 |-------------|---------------------------------|-----------------------|------------------------------------------------------|
-| POST        | /follows/{user-id}             | 팔로우 요청           | 특정 user-id에 대해 팔로우를 요청합니다.              |
-| DELETE      | /follows/{user-id}             | 팔로우 취소           | 특정 user-id에 대한 팔로우를 취소합니다.              |
-| GET         | /follows/following/{user-id}   | 팔로잉 목록 조회      | 특정 user-id의 팔로잉 목록을 조회합니다.              |
-| GET         | /follows/follower/{user-id}    | 팔로워 목록 조회      | 특정 user-id의 팔로워 목록을 조회합니다.              |
-| GET         | /follows/count/{user-id}       | 팔로잉/팔로워 수 조회 | 특정 user-id의 팔로잉 및 팔로워 수를 조회합니다.      |
-| GET         | /follows/check/{user-id}       | 맞팔 여부 확인        | 특정 user-id와의 맞팔로우 여부를 확인합니다.          |
+| POST        | `/follows/{user-id}`             | 팔로우 요청           | 특정 user-id에 대해 팔로우를 요청합니다.              |
+| DELETE      | `/follows/{user-id}`             | 팔로우 취소           | 특정 user-id에 대한 팔로우를 취소합니다.              |
+| GET         | `/follows/following/{user-id}`   | 팔로잉 목록 조회      | 특정 user-id의 팔로잉 목록을 조회합니다.              |
+| GET         | `/follows/follower/{user-id}`    | 팔로워 목록 조회      | 특정 user-id의 팔로워 목록을 조회합니다.              |
+| GET         | `/follows/count/{user-id}`       | 팔로잉/팔로워 수 조회 | 특정 user-id의 팔로잉 및 팔로워 수를 조회합니다.      |
+| GET         | `/follows/check/{user-id}`       | 맞팔 여부 확인        | 특정 user-id와의 맞팔로우 여부를 확인합니다.          |
 
 
 
