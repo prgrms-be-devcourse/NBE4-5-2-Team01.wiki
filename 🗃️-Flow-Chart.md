@@ -1,4 +1,4 @@
-# 음악 캘린더 API Documentation
+# 음악 캘린더 Flow Chart
 
 음악 캘린더 서비스의 Flow Chart
 
